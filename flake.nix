@@ -8,7 +8,7 @@
     pkgs = nixpkgs.legacyPackages.x86_64-linux;
   in {
     packages.x86_64-linux = {
-      default = pkgs.writeShellScriptBin "os-rise-dock" ''exec ${pkgs.quickshell}/bin/qs -p ${self} "$@"'';
+      default = pkgs.writeShellScriptBin "hyprland-animated-dock" ''exec ${pkgs.quickshell}/bin/qs -p ${self} "$@"'';
       os-rise-theme = pkgs.writeShellScriptBin "os-rise-theme" ''exec ${pkgs.python3.withPackages (p: [p.pillow])}/bin/python3 ${self}/tools/os-rise-theme "$@"'';
     };
   };

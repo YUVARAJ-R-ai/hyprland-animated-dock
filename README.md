@@ -1,6 +1,6 @@
-# OS Rise Themes
+# Hyprland Animated Dock
 
-One theme for the whole Hyprland desktop, and a dock that assembles itself like a suit of armour. Part of OS Rise.
+One theme for the whole Hyprland desktop, and a dock that assembles itself like a suit of armour. Part of [Enma](https://github.com/YUVARAJ-R-ai/enma-hyprland).
 
 - **The dock** has the theme's shape: red and gold metal plates that unfold from a reactor, horned leaves, ink, parchment, a web, a poster.
 - **The wallpaper** moves a little with your desktops and changes with a transition of its own for each theme.
@@ -13,7 +13,7 @@ One theme for the whole Hyprland desktop, and a dock that assembles itself like 
 nix run .                              # the dock and the wallpaper
 nix run .#os-rise-theme -- use ink     # change the theme everywhere
 ```
-Open the dock with a click, or with a key: `bind = SUPER, D, global, os-rise-dock:toggle`. Your row of apps is in `~/.config/os-rise/settings.json` under `modules.dock.options.apps`.
+Open the dock with a click, or with a key: `bind = SUPER, D, global, hyprland-animated-dock:toggle`. Your row of apps is in `~/.config/os-rise/settings.json` under `modules.dock.options.apps`.
 
 ## Pictures
 

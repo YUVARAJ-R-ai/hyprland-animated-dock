@@ -6,7 +6,7 @@ import Quickshell.Wayland
 import qs.core
 import "../modules/shape"
 
-// A small dock: the time at rest; a click or the key (os-rise-dock:toggle) opens it on your row of apps.
+// A small dock: the time at rest; a click or the key (hyprland-animated-dock:toggle) opens it on your row of apps.
 // The metal (Iron Man's suit, Loki's horns) or the one surface (ink, parchment, web, poster) comes from the theme.
 PanelWindow {
     id: win
@@ -28,7 +28,7 @@ PanelWindow {
     color: "transparent"
     mask: Region { item: win.open ? all : small }
     WlrLayershell.layer: WlrLayer.Top
-    WlrLayershell.namespace: "os-rise-dock"
+    WlrLayershell.namespace: "hyprland-animated-dock"
     WlrLayershell.keyboardFocus: open ? WlrKeyboardFocus.Exclusive : WlrKeyboardFocus.None
 
     NumberAnimation { id: move; target: win; property: "m"; easing.type: win.plated ? Easing.Linear : Easing.InOutCubic }
