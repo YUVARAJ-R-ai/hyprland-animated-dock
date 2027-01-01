@@ -1,0 +1,98 @@
+{
+ "format": 1,
+ "id": "thrones",
+ "name": "Game of Thrones",
+ "personal": true,
+ "author": "",
+ "license": "",
+ "colors": {
+  "you": "#7d1712",
+  "agent": "#1f4f7a",
+  "ink": "#dcc795",
+  "panel": "#e6d3a8",
+  "agentPanel": "#ccd3cd",
+  "paper": "#2a1a0e",
+  "muted": "#5f4730",
+  "line": "#b89a68",
+  "amber": "#8a5a12",
+  "accent": "#7d1712",
+  "hot": "#7d1712",
+  "hotFg": "#fbecc9",
+  "over": "#f5ead2",
+  "ground": "#090e14",
+  "drawing": "#bddbf0",
+  "win": "#1a1d25",
+  "winFg": "#eadfca",
+  "winAccent": "#e9bd6c"
+ },
+ "fonts": {
+  "title": "Cinzel",
+  "read": "EB Garamond",
+  "files": [
+   "cinzel.ttf",
+   "garamond.ttf"
+  ]
+ },
+ "radius": 10,
+ "corners": [
+  28,
+  28,
+  6,
+  6
+ ],
+ "shape": "parchment",
+ "transition": "burn",
+ "cockpit": "banners",
+ "music": "snow",
+ "motion": "weight",
+ "pictures": [
+  {
+   "image": "snow.jpg",
+   "depth": "snow-d.jpg",
+   "glass": "snow-glass.jpg"
+  },
+  {
+   "image": "battle.jpg",
+   "depth": "battle-d.jpg",
+   "glass": "battle-glass.jpg"
+  }
+ ],
+ "light": {
+  "colors": {
+   "win": "#eef1f0",
+   "winFg": "#1d2128",
+   "winAccent": "#7d1712"
+  }
+ },
+ "dark": {
+  "colors": {
+   "ink": "#0c1118",
+   "panel": "#151d28",
+   "agentPanel": "#071420",
+   "paper": "#e8eef2",
+   "muted": "#93a4b3",
+   "line": "#33424f",
+   "you": "#f0865a",
+   "agent": "#6fb8f0",
+   "amber": "#e0b060",
+   "accent": "#d8c08a",
+   "hot": "#7d1712",
+   "hotFg": "#fbeee0",
+   "win": "#11161e",
+   "winFg": "#e4ebf0",
+   "winAccent": "#d8c08a"
+  },
+  "pictures": [
+   {
+    "image": "snow-dark.jpg",
+    "depth": "snow-dark-d.jpg",
+    "glass": "snow-dark-glass.jpg"
+   },
+   {
+    "image": "battle-dark.jpg",
+    "depth": "battle-dark-d.jpg",
+    "glass": "battle-dark-glass.jpg"
+   }
+  ]
+ }
+}

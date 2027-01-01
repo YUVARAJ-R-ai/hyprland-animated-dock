@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "id": "spiderman",
+ "name": "Spider-Man",
+ "personal": true,
+ "author": "",
+ "license": "",
+ "colors": {
+  "you": "#ff5a6e",
+  "agent": "#58d0ff",
+  "ink": "#080b1f",
+  "panel": "#10163a",
+  "agentPanel": "#06263a",
+  "paper": "#ffffff",
+  "muted": "#a3abcf",
+  "line": "#2c356b",
+  "amber": "#ffb454",
+  "accent": "#9cc8ff",
+  "hot": "#d91f3a",
+  "hotFg": "#ffffff",
+  "over": "#f0f3ff",
+  "ground": "#070a20",
+  "drawing": "#ff5c70",
+  "win": "#0d1330",
+  "winFg": "#e9edff",
+  "winAccent": "#ff7787"
+ },
+ "fonts": {
+  "title": "Saira",
+  "read": "Saira",
+  "files": [
+   "saira.ttf"
+  ]
+ },
+ "radius": 20,
+ "corners": [
+  30,
+  30,
+  30,
+  30
+ ],
+ "shape": "web",
+ "transition": "web",
+ "cockpit": "dial",
+ "music": "strings",
+ "motion": "snap",
+ "pictures": [
+  {
+   "image": "spider.jpg",
+   "depth": "spider-d.jpg",
+   "glass": "spider-glass.jpg"
+  }
+ ],
+ "light": {
+  "colors": {
+   "win": "#f4f6ff",
+   "winFg": "#10163a",
+   "winAccent": "#b8203a"
+  }
+ },
+ "dark": {
+  "colors": {
+   "ink": "#04050f",
+   "panel": "#0a0e26",
+   "ground": "#04050f"
+  },
+  "pictures": [
+   {
+    "image": "spider-dark.jpg",
+    "depth": "spider-dark-d.jpg",
+    "glass": "spider-dark-glass.jpg"
+   }
+  ]
+ }
+}

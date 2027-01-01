@@ -1,0 +1,7 @@
+module Core
+singleton Theme 1.0 Theme.qml
+singleton Worlds 1.0 Worlds.qml
+singleton Settings 1.0 Settings.qml
+singleton Registry 1.0 Registry.qml
+singleton Log 1.0 Log.qml
+Shortcut 1.0 Shortcut.qml

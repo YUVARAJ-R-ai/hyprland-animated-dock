@@ -1,0 +1,101 @@
+{
+ "format": 1,
+ "id": "ink",
+ "name": "Ink",
+ "personal": false,
+ "author": "OS Rise",
+ "license": "",
+ "colors": {
+  "you": "#c8321f",
+  "agent": "#4cc3ff",
+  "ink": "#0e0c0b",
+  "panel": "#14110f",
+  "agentPanel": "#04101a",
+  "paper": "#e9e1cf",
+  "muted": "#8f8678",
+  "line": "#2a2622",
+  "amber": "#e0a030",
+  "accent": "#e0a030",
+  "hot": "#c8321f",
+  "hotFg": "#fff6e8",
+  "over": "#e9e1cf",
+  "ground": "#0e0c0b",
+  "drawing": "#e9e1cf",
+  "win": "#0e0c0b",
+  "winFg": "#e9e1cf",
+  "winAccent": "#e0a030"
+ },
+ "fonts": {
+  "title": "Cinzel",
+  "read": "Noto Serif CJK JP",
+  "files": []
+ },
+ "radius": 12,
+ "corners": [
+  12,
+  12,
+  12,
+  12
+ ],
+ "shape": "ink",
+ "transition": "wash",
+ "cockpit": "strokes",
+ "music": "strokes",
+ "motion": "snap",
+ "pictures": [
+  {
+   "image": "shinobi.jpg",
+   "depth": "shinobi-d.jpg",
+   "glass": "shinobi-glass.jpg"
+  },
+  {
+   "image": "system.jpg",
+   "depth": "system-d.jpg",
+   "glass": "system-glass.jpg"
+  },
+  {
+   "image": "realm.jpg",
+   "depth": "realm-d.jpg",
+   "glass": "realm-glass.jpg"
+  }
+ ],
+ "light": {
+  "colors": {
+   "you": "#b32a18",
+   "agent": "#1d5f86",
+   "ink": "#e6dac2",
+   "panel": "#f0e7d3",
+   "agentPanel": "#dbe8ec",
+   "paper": "#1f1812",
+   "muted": "#655a4b",
+   "line": "#c4b59a",
+   "amber": "#8a5a12",
+   "accent": "#8a5a12",
+   "hot": "#b32a18",
+   "hotFg": "#fff6e8",
+   "over": "#1f1812",
+   "ground": "#efe5cf",
+   "drawing": "#2a2019",
+   "win": "#f4ecda",
+   "winFg": "#1f1812",
+   "winAccent": "#8f3a1c"
+  },
+  "pictures": [
+   {
+    "image": "shinobi-light.jpg",
+    "depth": "shinobi-light-d.jpg",
+    "glass": "shinobi-light-glass.jpg"
+   },
+   {
+    "image": "system-light.jpg",
+    "depth": "system-light-d.jpg",
+    "glass": "system-light-glass.jpg"
+   },
+   {
+    "image": "realm-light.jpg",
+    "depth": "realm-light-d.jpg",
+    "glass": "realm-light-glass.jpg"
+   }
+  ]
+ }
+}

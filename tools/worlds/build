@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Build the owner's personal worlds from local pictures. Nothing it writes belongs in git.
+  tools/worlds/build --from <folder with o-<name>.jpg, o-<name>-d.jpg and fonts> [--out dist/worlds]
+Picture parts: image, depth (red = nearness, green = line drawing), glass (blurred, for panels)."""
+import argparse
+import json
+import pathlib
+import shutil
+import subprocess
+import sys
+
+from PIL import Image, ImageFilter
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str((ROOT / "shell" if (ROOT / "shell").is_dir() else ROOT) / "services/themes"))   # inside OS Rise, or the repo of its own
+from worldcheck import check_world  # noqa: E402
+
+a = argparse.ArgumentParser()
+a.add_argument("--from", dest="src", required=True, type=pathlib.Path)
+a.add_argument("--out", default=HERE.parent.parent / "dist/worlds", type=pathlib.Path)
+a = a.parse_args()
+ids = []
+for f in sorted((HERE / "recipes").glob("*.json")):
+    w = json.loads(f.read_text())
+    if errors := check_world(w):
+        sys.exit(f"{f.name}: " + "; ".join(errors))
+    d = a.out / w["id"]
+    d.mkdir(parents=True, exist_ok=True)
+    for p in w["pictures"]:
+        name = pathlib.Path(p["image"]).stem
+        shutil.copyfile(a.src / f"o-{name}.jpg", d / p["image"])
+        shutil.copyfile(a.src / f"o-{name}-d.jpg", d / p["depth"])
+        Image.open(a.src / f"o-{name}.jpg").convert("RGB").resize((480, 300)).filter(ImageFilter.GaussianBlur(9)).save(d / p["glass"], quality=82)
+    for font in w["fonts"]["files"]:
+        shutil.copyfile(a.src / font, d / font)
+    shutil.copyfile(f, d / "world.json")
+    ids.append(w["id"])
+lock = a.out / "lock"   # the personal lock-screen drawing: image + stroke order
+lock.mkdir(exist_ok=True)
+shutil.copyfile(a.src / "o-john.jpg", lock / "john.jpg")
+shutil.copyfile(a.src / "o-john-d.png", lock / "john-order.png")
+subprocess.run([sys.executable, HERE.parent / "art/night.py", a.out], check=True)   # the other mode of every picture (numpy, scipy)
+order = [i for i in ("ironman", "sekiro", "thrones", "loki", "spiderman", "onepiece") if i in ids]
+(a.out / "index.json").write_text(json.dumps(order + [i for i in ids if i not in order]) + "\n")
+print(f"built {len(ids)} worlds in {a.out}")

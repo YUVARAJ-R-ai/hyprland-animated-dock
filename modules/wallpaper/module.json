@@ -1,0 +1,15 @@
+{
+  "id": "wallpaper",
+  "kind": "surface",
+  "label": "Wallpaper",
+  "variants": {"still": "Wallpaper.qml"},
+  "default": "still",
+  "preload": true,
+  "options": {
+    "image": {"type": "string", "default": "", "label": "Your own image (empty = the world's picture)"},
+    "parallax": {"type": "bool", "default": true, "label": "Depth parallax on workspace switch"},
+    "depthMap": {"type": "string", "default": "", "label": "Depth map (empty = derived from the image)"},
+    "strength": {"type": "int", "default": 12, "label": "Parallax strength (‰ of the screen)", "min": 0, "max": 40, "step": 2, "unit": ""},
+    "video": {"type": "string", "default": "", "label": "Video wallpaper (needs mpvpaper; pauses when covered)"}
+  }
+}

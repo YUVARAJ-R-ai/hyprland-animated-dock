@@ -1,0 +1,87 @@
+{
+ "format": 1,
+ "id": "ironman",
+ "name": "Iron Man",
+ "personal": true,
+ "author": "",
+ "license": "",
+ "colors": {
+  "you": "#f2b65e",
+  "agent": "#7fe0c3",
+  "ink": "#1a0507",
+  "panel": "#3a0709",
+  "agentPanel": "#0d2622",
+  "paper": "#fdeee2",
+  "muted": "#cfaea3",
+  "line": "#6b2a24",
+  "amber": "#f2b65e",
+  "accent": "#aee6ff",
+  "hot": "#f2b65e",
+  "hotFg": "#260806",
+  "over": "#e3f5ff",
+  "ground": "#050a16",
+  "drawing": "#85dbff",
+  "win": "#141013",
+  "winFg": "#f3e6de",
+  "winAccent": "#f2b65e"
+ },
+ "fonts": {
+  "title": "Saira",
+  "read": "Saira",
+  "files": [
+   "saira.ttf"
+  ]
+ },
+ "radius": 16,
+ "corners": [
+  24,
+  24,
+  5,
+  24
+ ],
+ "shape": "suit",
+ "transition": "assemble",
+ "cockpit": "dial",
+ "music": "reactor",
+ "motion": "snap",
+ "pictures": [
+  {
+   "image": "tony.jpg",
+   "depth": "tony-d.jpg",
+   "glass": "tony-glass.jpg"
+  },
+  {
+   "image": "comic.jpg",
+   "depth": "comic-d.jpg",
+   "glass": "comic-glass.jpg"
+  }
+ ],
+ "light": {
+  "colors": {
+   "win": "#f7f2ed",
+   "winFg": "#231214",
+   "winAccent": "#a3161c"
+  }
+ },
+ "dark": {
+  "colors": {
+   "ink": "#0d0406",
+   "panel": "#22070a",
+   "agentPanel": "#04121a",
+   "line": "#5a2024",
+   "ground": "#04070e"
+  },
+  "pictures": [
+   {
+    "image": "tony-dark.jpg",
+    "depth": "tony-dark-d.jpg",
+    "glass": "tony-dark-glass.jpg"
+   },
+   {
+    "image": "comic-dark.jpg",
+    "depth": "comic-dark-d.jpg",
+    "glass": "comic-dark-glass.jpg"
+   }
+  ]
+ }
+}

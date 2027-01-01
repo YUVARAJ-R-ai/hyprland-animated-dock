@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "loki",
+ "name": "Loki",
+ "personal": true,
+ "author": "",
+ "license": "",
+ "colors": {
+  "you": "#f0a040",
+  "agent": "#8fc7ff",
+  "ink": "#041a10",
+  "panel": "#04301d",
+  "agentPanel": "#0a2233",
+  "paper": "#f3f2df",
+  "muted": "#a5b89f",
+  "line": "#2b5a40",
+  "amber": "#efd07c",
+  "accent": "#efd07c",
+  "hot": "#dfb64f",
+  "hotFg": "#0a2115",
+  "over": "#f6efd6",
+  "ground": "#03100a",
+  "drawing": "#e6b852",
+  "win": "#0b1712",
+  "winFg": "#e8eadb",
+  "winAccent": "#e6c063"
+ },
+ "fonts": {
+  "title": "Cinzel",
+  "read": "Saira",
+  "files": [
+   "cinzel.ttf",
+   "saira.ttf"
+  ]
+ },
+ "radius": 14,
+ "corners": [
+  4,
+  30,
+  4,
+  30
+ ],
+ "shape": "plates",
+ "transition": "drawn",
+ "cockpit": "dial",
+ "music": "threads",
+ "motion": "glide",
+ "pictures": [
+  {
+   "image": "loki.jpg",
+   "depth": "loki-d.jpg",
+   "glass": "loki-glass.jpg"
+  }
+ ],
+ "light": {
+  "colors": {
+   "win": "#f3f2e4",
+   "winFg": "#12241a",
+   "winAccent": "#0f6a3c"
+  }
+ },
+ "dark": {
+  "colors": {
+   "ink": "#020c07",
+   "panel": "#041a10",
+   "ground": "#010805"
+  },
+  "pictures": [
+   {
+    "image": "loki-dark.jpg",
+    "depth": "loki-dark-d.jpg",
+    "glass": "loki-dark-glass.jpg"
+   }
+  ]
+ }
+}

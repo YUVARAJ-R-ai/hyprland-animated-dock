@@ -1,0 +1,107 @@
+{
+ "format": 1,
+ "id": "onepiece",
+ "name": "One Piece",
+ "personal": true,
+ "author": "",
+ "license": "",
+ "colors": {
+  "you": "#a8321a",
+  "agent": "#1d5a78",
+  "ink": "#dcbd84",
+  "panel": "#e9cf9a",
+  "agentPanel": "#c9d2c4",
+  "paper": "#2b1a0d",
+  "muted": "#60442a",
+  "line": "#b08d58",
+  "amber": "#8a5a12",
+  "accent": "#8a2f12",
+  "hot": "#2b1a0d",
+  "hotFg": "#f3dfb3",
+  "over": "#f7e6c2",
+  "ground": "#160b06",
+  "drawing": "#f5a847",
+  "win": "#1c1410",
+  "winFg": "#f0e0c0",
+  "winAccent": "#f2b45a"
+ },
+ "fonts": {
+  "title": "Rye",
+  "read": "EB Garamond",
+  "files": [
+   "rye.ttf",
+   "garamond.ttf"
+  ]
+ },
+ "radius": 6,
+ "corners": [
+  5,
+  5,
+  5,
+  5
+ ],
+ "shape": "poster",
+ "transition": "wave",
+ "cockpit": "banners",
+ "music": "sea",
+ "motion": "weight",
+ "pictures": [
+  {
+   "image": "ace.jpg",
+   "depth": "ace-d.jpg",
+   "glass": "ace-glass.jpg"
+  },
+  {
+   "image": "wanted.jpg",
+   "depth": "wanted-d.jpg",
+   "glass": "wanted-glass.jpg"
+  }
+ ],
+ "light": {
+  "colors": {
+   "win": "#f3e4c3",
+   "winFg": "#2b1a0d",
+   "winAccent": "#8a2f12"
+  },
+  "pictures": [
+   {
+    "image": "ace-light.jpg",
+    "depth": "ace-light-d.jpg",
+    "glass": "ace-light-glass.jpg"
+   },
+   {
+    "image": "wanted.jpg",
+    "depth": "wanted-d.jpg",
+    "glass": "wanted-glass.jpg"
+   }
+  ]
+ },
+ "dark": {
+  "colors": {
+   "ink": "#160d08",
+   "panel": "#24170e",
+   "agentPanel": "#0a1a22",
+   "paper": "#f5e4bd",
+   "muted": "#b89c70",
+   "line": "#54391f",
+   "you": "#f2743c",
+   "agent": "#6fb8da",
+   "amber": "#f2b45a",
+   "accent": "#f2b45a",
+   "hot": "#f2b45a",
+   "hotFg": "#2b1a0d"
+  },
+  "pictures": [
+   {
+    "image": "ace.jpg",
+    "depth": "ace-d.jpg",
+    "glass": "ace-glass.jpg"
+   },
+   {
+    "image": "wanted-dark.jpg",
+    "depth": "wanted-dark-d.jpg",
+    "glass": "wanted-dark-glass.jpg"
+   }
+  ]
+ }
+}

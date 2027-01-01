@@ -1,0 +1,95 @@
+{
+ "format": 1,
+ "id": "sekiro",
+ "name": "Sekiro",
+ "personal": true,
+ "author": "",
+ "license": "",
+ "colors": {
+  "you": "#f0604a",
+  "agent": "#7fb9d6",
+  "ink": "#0f0c0b",
+  "panel": "#1b1716",
+  "agentPanel": "#101b21",
+  "paper": "#efe6d2",
+  "muted": "#a99e90",
+  "line": "#3a322d",
+  "amber": "#d9a24a",
+  "accent": "#f0604a",
+  "hot": "#bd2916",
+  "hotFg": "#fff3e2",
+  "over": "#17130f",
+  "ground": "#e7ddc8",
+  "drawing": "#17130f",
+  "win": "#ece3cf",
+  "winFg": "#1a1512",
+  "winAccent": "#a8210f"
+ },
+ "fonts": {
+  "title": "Shippori Mincho",
+  "read": "Shippori Mincho",
+  "files": [
+   "shippori.ttf"
+  ]
+ },
+ "radius": 14,
+ "corners": [
+  5,
+  26,
+  26,
+  26
+ ],
+ "shape": "wash",
+ "transition": "cuts",
+ "cockpit": "strokes",
+ "music": "circle",
+ "motion": "snap",
+ "pictures": [
+  {
+   "image": "temple.jpg",
+   "depth": "temple-d.jpg",
+   "glass": "temple-glass.jpg"
+  },
+  {
+   "image": "shadow.jpg",
+   "depth": "shadow-d.jpg",
+   "glass": "shadow-glass.jpg"
+  }
+ ],
+ "light": {
+  "pictures": [
+   {
+    "image": "temple.jpg",
+    "depth": "temple-d.jpg",
+    "glass": "temple-glass.jpg"
+   },
+   {
+    "image": "shadow-light.jpg",
+    "depth": "shadow-light-d.jpg",
+    "glass": "shadow-light-glass.jpg"
+   }
+  ]
+ },
+ "dark": {
+  "colors": {
+   "ground": "#0d0f16",
+   "drawing": "#e7ddc8",
+   "over": "#f3ead8",
+   "win": "#100f12",
+   "winFg": "#ece3cf",
+   "winAccent": "#f0604a"
+  },
+  "pictures": [
+   {
+    "image": "temple-dark.jpg",
+    "depth": "temple-dark-d.jpg",
+    "glass": "temple-dark-glass.jpg"
+   },
+   {
+    "image": "shadow.jpg",
+    "depth": "shadow-d.jpg",
+    "glass": "shadow-glass.jpg"
+   }
+  ]
+ }
+}
