@@ -2,9 +2,9 @@
 
 A dock for Hyprland that puts itself together like a suit of armour, with moving wallpapers and a theme engine that recolours your apps to match. Made with [Quickshell](https://quickshell.org).
 
-![The dock in action: five themes and the changes between them](docs/media/dock.webp)
+[![The dock puts itself together like armour](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-ironman.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-ironman-full.avif)
 
-[Watch it sharper, as a video (27 seconds, no sound)](https://github.com/YUVARAJ-R-ai/hyprland-animated-dock/raw/main/docs/media/dock.mp4)
+**[All themes, dark and light, in the gallery](https://github.com/YUVARAJ-R-ai/enma-hyprland/tree/gallery#worlds)**
 
 ## What it does
 
@@ -12,12 +12,18 @@ A dock for Hyprland that puts itself together like a suit of armour, with moving
 
 | | |
 |---|---|
-| ![Armour](docs/media/suit.webp) Red and gold plates unfold around a reactor | ![Horns](docs/media/horns.webp) Green leaves and golden horns |
-| ![Web](docs/media/web.webp) A web in the corners | ![Parchment](docs/media/parchment.webp) A scroll with a wax seal |
+| [![Horns](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-loki-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-loki-full.avif)<br>**Horns** (Loki): green leaves and golden horns | [![Web](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-spiderman-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-spiderman-full.avif)<br>**Web** (Spider-Man): a web in the corners |
+| [![Parchment](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-thrones-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-thrones-full.avif)<br>**Parchment** (Game of Thrones): a scroll with a wax seal | [![Poster](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-onepiece-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-onepiece-full.avif)<br>**Poster** (One Piece): a wanted poster |
+| [![Wash](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-sekiro-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-sekiro-full.avif)<br>**Wash** (Sekiro): a brush of dark water | [![Ink](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-ink-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/dock-ink-full.avif)<br>**Ink** (Ink): torn paper |
 
-There are also ink, wash and poster shapes.
+In the films the dock is the larger one from [Enma](https://github.com/YUVARAJ-R-ai/enma-hyprland), with pages for music, desktops and more. The dock in this repo has the same shapes and movements, with your row of apps inside.
 
 **The wallpaper** moves a little when you switch workspaces. Changing the theme plays that theme's own transition: a web spins over the screen, the old picture burns away, or ink washes it out.
+
+| | |
+|---|---|
+| [![A web spins over the screen](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/change-spiderman-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/change-spiderman-full.avif) | [![The old picture burns away](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/change-thrones-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/change-thrones-full.avif) |
+| [![The new picture is put together](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/change-ironman-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/change-ironman-full.avif) | [![A wave rolls over it](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/change-onepiece-small.avif)](https://raw.githubusercontent.com/YUVARAJ-R-ai/enma-hyprland/gallery/films/change-onepiece-full.avif) |
 
 **The theme engine** writes the same colours for kitty, GTK 3 and 4, Qt, KDE apps, VS Code, Obsidian, Neovim, btop, cava, mpv, Walker, yazi, Luciole and folder icons.
 
@@ -81,7 +87,9 @@ Shapes: `suit`, `plates`, `web`, `parchment`, `poster`, `wash`, `ink`. Transitio
 
 ## Pictures and names
 
-Only the theme **ink** comes with pictures, which were made for it. The themes named after films, series and games are fan work: just colours, shapes and movement, with no pictures from them. They aren't connected to or approved by the owners of those names. The simple backgrounds in the pictures above were drawn for this page.
+The theme **ink** comes with its pictures, which were made for it. The pictures of the other themes are in the [gallery](https://github.com/YUVARAJ-R-ai/enma-hyprland/tree/gallery#get-the-wallpapers), with the commands that add them; without them those themes only have their colours and shapes.
+
+The other wallpapers were found on Pinterest. Several look AI-made, one is a scene from the series, and two carry a mark ("ARTVERSE" on Spider-Man, "The Shadows" on Sekiro); more about their makers isn't known. They show characters that belong to their owners. This is fan work: nobody there approved it or has anything to do with it, and the licence below does not cover those wallpapers. Is one yours? [Open an issue](https://github.com/YUVARAJ-R-ai/enma-hyprland/issues) and it gets your name or goes away.
 
 ## How it works
 

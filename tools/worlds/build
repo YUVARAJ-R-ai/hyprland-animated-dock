@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the owner's personal worlds from local pictures. Nothing it writes belongs in git.
+"""Build the worlds that show other people's characters, from local pictures. What it writes belongs in Enma's branch `gallery`, not here.
   tools/worlds/build --from <folder with o-<name>.jpg, o-<name>-d.jpg and fonts> [--out dist/worlds]
 Picture parts: image, depth (red = nearness, green = line drawing), glass (blurred, for panels)."""
 import argparse

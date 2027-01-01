@@ -6,7 +6,7 @@ import Quickshell
 //   target / targetPicture  what the owner chose (settings)
 //   shown  / picture        what Theme uses; follows on commit(), which the wallpaper calls mid-transition.
 // Every world has a dark and a light version (world.json: "dark" and "light" say what differs from the rest).
-// Built-in worlds ship in shell/worlds; the owner's personal ones live in `dir` and never in the repo.
+// Built-in worlds ship in shell/worlds; all others live in `dir`.
 Singleton {
     id: root
 
