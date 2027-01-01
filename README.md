@@ -2,7 +2,9 @@
 
 A dock for Hyprland that puts itself together like a suit of armour, with moving wallpapers and a theme engine that recolours your apps to match. Made with [Quickshell](https://quickshell.org).
 
-![The armour closes around the dock](docs/media/suit-opening.webp)
+![The dock in action: five themes and the changes between them](docs/media/dock.webp)
+
+[Watch it sharper, as a video (27 seconds, no sound)](https://github.com/YUVARAJ-R-ai/hyprland-animated-dock/raw/main/docs/media/dock.mp4)
 
 ## What it does
 
@@ -95,4 +97,4 @@ This is one part of [Enma](https://github.com/YUVARAJ-R-ai/enma-hyprland), a com
 
 ## Licence
 
-No licence is chosen yet. Until then you may read and try the code, but not reuse or republish it.
+[MIT](LICENSE): use it, change it and build on it. Keep the copyright notice.
